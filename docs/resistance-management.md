@@ -15,7 +15,7 @@ Resistance is expected and treated as information. Most of it tells the program 
 | Distrust of accuracy | MSLs, reps | "What if it gets a drug fact wrong in front of a doctor?" | Knowledge | Show how sources are cited; train on checking; publish monthly accuracy sample results | Chief Medical Officer |
 | "Another tool" fatigue | Reps | "The last CRM upgrade slowed us down." | Desire | Small pilot first; share pilot time-saved numbers from peers; fix top 3 pain points before wave 1 | Change lead |
 | Losing a familiar metric | District managers | "How do I manage without call counts?" | Desire, Knowledge | New scorecard with examples; coaching workshop; regional directors model it | VP, Sales Operations |
-| Workload spike | MLR, pharmacovigilance | "We can't absorb this on top of our day jobs." | Ability | Contract reviewers for 8 weeks; temporary intake staff during waves; volume forecasts from the pilot | Heads of MLR and pharmacovigilance |
+| Workload spike | MLR, drug safety | "We can't absorb this on top of our day jobs." | Ability | Contract reviewers for 8 weeks; temporary intake staff during waves; volume forecasts from the pilot | Heads of MLR and the drug safety team |
 | Compliance caution | Compliance, legal | "We can't approve what we can't audit." | Knowledge | Involve them in guardrail design from week 2; give audit access and kill-switch authority | Chief Compliance Officer |
 
 ## How resistance is spotted

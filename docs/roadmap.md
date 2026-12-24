@@ -42,7 +42,7 @@ gantt
 
 - **Who:** 4 districts (44 reps, chosen to cover both brands and both urban and rural territories) and 10 MSLs
 - **How:** managers and champions trained 2 weeks ahead; reps and MSLs trained and certified the week before go-live; champion huddles weekly
-- **What we learn:** time saved, flag volumes for pharmacovigilance, the most common errors, what reps hate, what needs fixing before scale
+- **What we learn:** time saved, flag volumes for the drug safety team, the most common errors, what reps hate, what needs fixing before scale
 - **Short-term win to publicize:** first time-study result at week 6
 
 ### Gate 1: go or no-go for wave 1
@@ -58,7 +58,7 @@ All must be met. If one is missed, the coalition decides whether to fix and re-t
 | Rep admin time | Down at least 1.5 hours a week compared with matched districts |
 | Pilot rep Desire score | 3.5 or higher |
 | New district manager scorecard | Approved |
-| Pharmacovigilance staffing for waves | In place, based on pilot flag volumes |
+| Drug safety staffing for waves | In place, based on pilot flag volumes |
 
 ## Phase 2: Waves (months 6 to 10)
 

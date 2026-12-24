@@ -9,7 +9,7 @@ A change plan for bringing a generative AI assistant to 420 sales reps and 64 me
 ## At a glance
 
 - **The change:** Kestrelmoor is putting "Field Copilot," a generative AI assistant inside its CRM, in front of 484 field employees. It writes pre-call briefings, turns dictated notes into call reports, drafts follow-up emails from approved content and summarizes literature for medical teams.
-- **Why it's hard:** The technology is the easy part. The industry has bought AI faster than people use it. In Deloitte's 2026 State of AI survey of 378 life sciences and health care leaders, only 24% of workers with access to sanctioned AI tools use them in more than 60% of their daily work, and 89% of organizations have not redesigned jobs around AI. In Deloitte's 2026 life sciences outlook, only 22% of executives said they have scaled AI successfully.
+- **Why it's hard:** The technology is the easy part. The industry has bought AI faster than people use it. In Deloitte's 2026 State of AI survey of 378 life sciences and health care leaders, only 24% of workers with AI access use it more than 60% of the time in their daily workflow, and 89% of life sciences and health care companies have not redesigned jobs around AI. In Deloitte's 2026 life sciences outlook, only 22% of executives said they have scaled AI successfully.
 - **The biggest risks are compliance risks:** a missed adverse event, an off-label claim in a drafted email, or patient details saved in a call note. Each one has a guardrail and an owner in this plan.
 - **The plan:** 12 months in four phases, with a 90-day pilot in 4 districts and a go/no-go gate before every wave.
 - **The goal by month 12:** 60% of users relying on the copilot for most of their calls, 2.5 hours a week of admin given back to each rep, and zero compliance flags reaching a saved record.
@@ -90,7 +90,7 @@ quadrantChart
     MLR reviewers: [0.7, 0.75]
     District managers: [0.8, 0.8]
     Regional directors: [0.5, 0.7]
-    Pharmacovigilance: [0.65, 0.6]
+    Drug safety: [0.65, 0.6]
     Sales reps: [0.95, 0.45]
     MSLs: [0.85, 0.4]
     CRM and IT team: [0.6, 0.55]
@@ -109,7 +109,7 @@ The change is not the same size for everyone. Full assessment: [docs/change-impa
 | District managers | 38 | Coach from copilot briefings; stop judging reps by call volume | High |
 | MSLs | 64 | Use summaries and insight capture; check every summary against the source | High |
 | MLR reviewers | 14 | Approve reusable content modules up front instead of one email at a time | High |
-| Pharmacovigilance intake | 9 | More possible adverse events flagged, earlier | Medium |
+| Drug safety intake | 9 | More possible adverse events flagged, earlier | Medium |
 | Compliance | 7 | Monitor copilot flags and audit samples monthly | Medium |
 | CRM and IT team | 19 | Run, tune and support the tool | Medium |
 | Regional directors | 6 | Sponsor in their region; review adoption data | Low |
@@ -124,15 +124,15 @@ A (fictional) pre-launch pulse survey of 312 people scored each group on ADKAR f
 | District managers | 3.4 | 2.4 | 2.0 | 2.2 | 1.8 | Desire |
 | MSLs | 3.5 | 3.1 | 2.0 | 2.1 | 2.3 | Knowledge |
 | MLR reviewers | 2.7 | 2.5 | 1.9 | 2.0 | 2.0 | Awareness |
-| Pharmacovigilance | 2.5 | 3.0 | 2.2 | 2.0 | 2.4 | Awareness |
+| Drug safety | 2.5 | 3.0 | 2.2 | 2.0 | 2.4 | Awareness |
 
-Reps know the tool is coming but don't yet want it; their top worry in open comments was that managers would use the copilot to watch them. MLR and pharmacovigilance barely know it affects them. Those two findings drive the first eight weeks of the plan.
+Reps know the tool is coming but don't yet want it; their top worry in open comments was that managers would use the copilot to watch them. MLR and the drug safety team barely know it affects them. Those two findings drive the first eight weeks of the plan.
 
 **Top five risks** (full register of 12 risks: [docs/readiness-and-risk.md](docs/readiness-and-risk.md))
 
 | Risk | Likelihood | Impact | Main mitigation |
 | --- | --- | --- | --- |
-| A possible adverse event in a dictated note is missed or not forwarded | Medium | Severe | Screen blocks saving until the rep reports it; monthly audit sample by pharmacovigilance |
+| A possible adverse event in a dictated note is missed or not forwarded | Medium | Severe | Screen blocks saving until the rep reports it; monthly audit sample by the drug safety team |
 | A drafted email makes an off-label or unbalanced claim | Medium | Severe | Drafts only assemble MLR-approved modules; no free-written claims |
 | Reps see the copilot as surveillance and avoid it | High | High | Publish a "what we track and what we don't" policy before launch |
 | District managers keep judging reps by call volume | High | High | Change manager scorecards before wave 1 |
@@ -161,7 +161,7 @@ Logins don't prove adoption. The plan measures in three layers and watches compl
 | Adoption (leading) | Weekly active users | 80% by month 9 |
 | Proficiency | Share of calls with a copilot-drafted report the user kept with light edits | 70% |
 | Outcomes (lagging) | Rep time with providers | 40%, up from 32% |
-| Guardrails | Adverse event flags forwarded to pharmacovigilance on time | 100% |
+| Guardrails | Adverse event flags forwarded to the drug safety team on time | 100% |
 
 Pilot districts are compared with similar districts that haven't started yet, so the outcome numbers show what the copilot changed rather than what the year changed.
 
@@ -192,13 +192,13 @@ gantt
 
 Each recommendation comes from a finding above and the number behind it.
 
-1. **Name two sponsors, the Chief Commercial Officer and the Chief Medical Officer, and give them a calendar.** Sponsorship is the top factor in Prosci's research: 79% of projects with extremely effective sponsors met objectives, compared with 27% without. Each sponsor attends the pilot readout and one district meeting per wave.
+1. **Name two sponsors, the Chief Commercial Officer and the Chief Medical Officer, and give them a calendar.** Sponsorship is the top factor in Prosci's research: 79% of projects with extremely effective sponsors met objectives, compared with 27% with extremely ineffective ones. Each sponsor attends the pilot readout and one district meeting per wave.
 2. **Train district managers first and change their scorecards before wave 1.** Prosci found 43% of change practitioners name mid-level managers as the most resistant group, and Kestrelmoor's managers scored lowest on Reinforcement (1.8). If managers are still judged on call volume, reps will be too.
-3. **Publish a "what we track and what we don't" policy before launch.** Desire is the reps' barrier point (2.6), and surveillance was their top worry. Managers see usage counts, never the text of notes or dictations. Only 29% of life sciences and health care organizations measure worker trust, according to Deloitte, so Kestrelmoor will measure it every 30 days.
+3. **Publish a "what we track and what we don't" policy before launch.** Desire is the reps' barrier point (2.6), and surveillance was their top worry. Managers see usage counts, never the text of notes or dictations. Only 29% of life sciences and health care companies measure worker trust at all, according to Deloitte, so Kestrelmoor will measure it every 30 days.
 4. **Gate access on certification with compliance scenarios.** Deloitte found only 15% of life sciences and health care organizations rate their talent as highly prepared for AI. A missed adverse event is the worst outcome in the risk register, so no one uses the tool before practicing that scenario.
-5. **Let the copilot assemble approved content, never write claims.** There is no FDA guidance on AI in promotion yet. Approving reusable content modules up front also turns MLR from a bottleneck into a partner, which matters because MLR scored lowest on Awareness (2.7).
-6. **Measure daily use and interaction quality, not logins or call volume.** Only 24% of workers with AI access use it in more than 60% of their daily work (Deloitte). The program reports "share of calls using the copilot" and time with providers, and drops call volume as a success measure, as Deloitte's work on biopharma reps also recommends.
-7. **Fund reinforcement through month 12 and redesign the rep job.** In Prosci's research, 63% of projects that set aside resources for reinforcement met objectives, compared with 41% that didn't. Deloitte found 89% of organizations have not redesigned jobs around AI. Kestrelmoor will rewrite the rep job description and call-reporting rules, so the old manual process is retired rather than left alongside the new one.
+5. **Let the copilot assemble approved content, never write claims.** There is no FDA guidance on AI in promotion yet. Approving reusable content modules up front also turns MLR from a bottleneck into a partner, which matters because MLR reviewers (2.7) and the drug safety team (2.5) had the lowest Awareness of any group.
+6. **Measure daily use and interaction quality, not logins or call volume.** Only 24% of workers with AI access use it more than 60% of the time in their daily workflow (Deloitte). The program reports "share of calls using the copilot" and time with providers, and drops call volume as a success measure, as Deloitte's work on biopharma reps also recommends.
+7. **Fund reinforcement through month 12 and redesign the rep job.** In Prosci's research, 63% of projects that set aside resources for reinforcement met objectives, compared with 41% that didn't. Deloitte found 89% of life sciences and health care companies have not redesigned jobs around AI. Kestrelmoor will rewrite the rep job description and call-reporting rules, so the old manual process is retired rather than left alongside the new one.
 
 ## What this case study shows
 

@@ -26,7 +26,7 @@
 | Certification assessment | Online | 30 min | 30 min | 30 min | 30 min |
 | **Total** | | **about 5 hours** | **about 6.5 hours** | **about 5 hours** | **about 6 hours** |
 
-Supporting groups get shorter, targeted sessions: MLR reviewers (content-module workshop, 3 hours), pharmacovigilance intake (flag triage, 2 hours), compliance (audit and override review, 2 hours), help desk and CRM team (support scripts, 3 hours).
+Supporting groups get shorter, targeted sessions: MLR reviewers (content-module workshop, 3 hours), drug safety intake (flag triage, 2 hours), compliance (audit and override review, 2 hours), help desk and CRM team (support scripts, 3 hours).
 
 ## Compliance scenarios practiced by everyone
 

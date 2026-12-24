@@ -17,7 +17,7 @@ Kotter's second step is building a guiding coalition. For Field Copilot it has t
 | Member | VP, Sales Operations | Owns the CRM and the data the copilot reads |
 | Member | Chief Compliance Officer | Signs off on guardrails and audit design |
 | Member | Head of MLR Review | Approves the content modules the copilot can use |
-| Member | Head of Pharmacovigilance | Owns adverse event intake and its timelines |
+| Member | Head of Drug Safety | Owns adverse event intake and its timelines |
 | Member | Change lead (program) | Runs this plan day to day |
 
 Two sponsors are used because the tool serves two functions that are deliberately kept apart. A single commercial sponsor would make MSLs assume the tool is a sales tool.
@@ -33,7 +33,7 @@ Two sponsors are used because the tool serves two functions that are deliberatel
 | MSL managers | 8 | Medium | Medium | Supportive | Insight-quality reports; coaching guide | Chief Medical Officer |
 | MLR reviewers | 14 | High | High | Unaware of scope; worried about volume | Early involvement; content-module model; volume forecast | Head of MLR Review |
 | Compliance | 7 | Medium | High | Cautious | Guardrail design sign-off; audit access | Chief Compliance Officer |
-| Pharmacovigilance intake | 9 | Medium | Medium | Unaware; expects a spike in reports | Flag volume forecast; triage rules; extra staff during waves | Head of Pharmacovigilance |
+| Drug safety intake | 9 | Medium | Medium | Unaware; expects a spike in reports | Flag volume forecast; triage rules; extra staff during waves | Head of Drug Safety |
 | CRM and IT team | 19 | Medium | Medium | Supportive; stretched | Clear support model; vendor escalation path | VP, Sales Operations |
 | HR and L&D | 6 | Low | Low | Supportive | Updated job descriptions; training calendar | Change lead |
 | Chief Commercial Officer and Chief Medical Officer | 2 | Low | High | Committed | Short, regular readouts; specific sponsor asks | Change lead |

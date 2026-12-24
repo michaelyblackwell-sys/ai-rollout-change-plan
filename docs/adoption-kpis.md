@@ -6,7 +6,7 @@
 
 ## Why three layers
 
-Access is not adoption. Deloitte's 2026 State of AI survey found that 60% of life sciences and health care workers have sanctioned AI tools, but only 24% of those use AI in more than 60% of their daily work. Logins would show a success that isn't there. The plan tracks use, then skill, then results, and watches compliance guardrails the whole time.
+Access is not adoption. Deloitte's 2026 State of AI survey found that 60% of life sciences and health care workers have sanctioned AI tools, but only 24% of those use it more than 60% of the time in their daily workflow. Logins would show a success that isn't there. The plan tracks use, then skill, then results, and watches compliance guardrails the whole time.
 
 It also drops call volume as a success measure. Deloitte's work on biopharma reps recommends measuring interaction quality (follow-up rigor, content timeliness and relevance, MSL referrals) instead of activity counts.
 
@@ -26,7 +26,7 @@ It also drops call volume as a success measure. Deloitte's work on biopharma rep
 | Outcome | Report timeliness | Call reports saved within 24 hours of the call | 68% | 90% | CRM | Monthly | Sales operations |
 | Outcome | Follow-up speed | Business days from call to follow-up email | 3.1 | 1.0 | CRM | Monthly | Sales operations |
 | Outcome | Insight capture (MSLs) | MSL interactions with a logged scientific insight | 40% | 65% | CRM | Monthly | Medical operations |
-| Guardrail | Adverse event timeliness | Copilot-flagged possible adverse events sent to pharmacovigilance within the company's required window | not measured | 100% | Safety system | Weekly | Pharmacovigilance |
+| Guardrail | Adverse event timeliness | Copilot-flagged possible adverse events sent to the drug safety team within the company's required window | not measured | 100% | Safety system | Weekly | Drug safety |
 | Guardrail | Audit misses | Adverse events, unapproved-use content or patient details found in the monthly audit of 200 saved notes | not measured | 0 | Compliance audit | Monthly | Compliance |
 | Guardrail | Accuracy sample | Briefings and summaries in the monthly sample with a factual error | not measured | under 2% | Accuracy review | Monthly | AI review board |
 | Guardrail | Unapproved content in drafts | Drafts containing anything outside approved modules | not measured | 0 | MLR spot check | Monthly | MLR |

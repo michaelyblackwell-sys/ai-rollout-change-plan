@@ -21,7 +21,7 @@
 | District managers | You'll be measured on your team's time with providers and follow-up quality, not call counts. You get trained first so you can coach. |
 | MSLs | Your version is built separately for medical work, uses only scientific sources and cites everything so you can check it. |
 | MLR | Approving reusable modules once means fewer one-off reviews later. You decide what the copilot is allowed to say. |
-| Pharmacovigilance | Expect more possible adverse events flagged, earlier. Here is the forecast and the extra support. |
+| Drug safety | Expect more possible adverse events flagged, earlier. Here is the forecast and the extra support. |
 
 ## Communication calendar
 
@@ -29,7 +29,7 @@ Weeks are counted from the start of Phase 0 (week 1). Pilot starts week 9; wave 
 
 | # | When | Audience | Message | Channel | Sender |
 | --- | --- | --- | --- | --- | --- |
-| 1 | Week 2 | MLR, compliance, pharmacovigilance, privacy | What's coming, how it affects you, and your role in designing guardrails | Working session | Heads of each function |
+| 1 | Week 2 | MLR, compliance, drug safety, privacy | What's coming, how it affects you, and your role in designing guardrails | Working session | Heads of each function |
 | 2 | Week 3 | District managers and regional directors | The why, the new scorecard proposal, manager-first training | Leadership call | Chief Commercial Officer |
 | 3 | Week 4 | MSLs and MSL managers | The medical configuration and the firewall | Medical team meeting | Chief Medical Officer |
 | 4 | Week 6 | All field staff | Why we're doing this; what we track and what we don't | 3-minute sponsor video and email | Both sponsors |
@@ -56,5 +56,5 @@ Weeks are counted from the start of Phase 0 (week 1). Pilot starts week 9; wave 
 ## How we know communications are working
 
 - At least 85% of field staff can correctly answer "Can my manager read my dictations?" in the 30-day pulse
-- Awareness scores of 4.0 or higher for MLR and pharmacovigilance by the end of Phase 0
+- Awareness scores of 4.0 or higher for MLR and the drug safety team by the end of Phase 0
 - Questions in the Teams channel shift from "why" to "how" by week 4 of each wave

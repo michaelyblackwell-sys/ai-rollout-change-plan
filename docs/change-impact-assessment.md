@@ -14,7 +14,7 @@ For each role, the assessment looks at five dimensions of change: process, tools
 | District managers | 38 | Medium | Medium | High | High | High |
 | MSLs | 64 | High | High | Medium | Medium | High |
 | MLR reviewers | 14 | High | Medium | Medium | Medium | High |
-| Pharmacovigilance intake | 9 | Medium | Low | Low | Medium | Medium |
+| Drug safety intake | 9 | Medium | Low | Low | Medium | Medium |
 | Compliance | 7 | Medium | Medium | Low | Low | Medium |
 | CRM and IT team | 19 | Medium | High | Low | Low | Medium |
 | MSL managers | 8 | Low | Medium | Medium | Medium | Medium |
@@ -57,7 +57,7 @@ For each role, the assessment looks at five dimensions of change: process, tools
 
 ## Medium-impact roles
 
-- **Pharmacovigilance intake (9):** more possible adverse events flagged, and earlier. Forecast during waves: 15% to 25% more intake records for 8 weeks (an estimate to be checked in the pilot). Needs triage rules and temporary staff.
+- **Drug safety intake (9):** more possible adverse events flagged, and earlier. Forecast during waves: 15% to 25% more intake records for 8 weeks (an estimate to be checked in the pilot). Needs triage rules and temporary staff.
 - **Compliance (7):** owns the monthly audit sample (200 random saved call reports) and reviews every override of a screen flag.
 - **CRM and IT team (19):** owns configuration, data quality fixes, vendor management and a 2-tier support model with champions as tier 0.
 - **MSL managers (8):** coach on insight quality; review the medical adoption dashboard.

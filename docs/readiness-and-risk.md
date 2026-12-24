@@ -14,7 +14,7 @@ A pre-launch survey (fictional, 312 responses from 545 people invited, a 57% res
 | District managers | 31 | 3.4 | 2.4 | 2.0 | 2.2 | 1.8 | Desire |
 | MSLs | 30 | 3.5 | 3.1 | 2.0 | 2.1 | 2.3 | Knowledge |
 | MLR reviewers | 9 | 2.7 | 2.5 | 1.9 | 2.0 | 2.0 | Awareness |
-| Pharmacovigilance | 6 | 2.5 | 3.0 | 2.2 | 2.0 | 2.4 | Awareness |
+| Drug safety | 6 | 2.5 | 3.0 | 2.2 | 2.0 | 2.4 | Awareness |
 
 Low Ability scores are expected before training. They become the focus once Desire and Knowledge are addressed.
 
@@ -50,7 +50,7 @@ Likelihood and impact are rated Low, Medium or High; Severe is used for impact w
 
 | ID | Risk | Likelihood | Impact | Mitigation | Owner |
 | --- | --- | --- | --- | --- | --- |
-| R1 | A possible adverse event in a note is missed or not forwarded in the required window | Medium | Severe | Real-time screen blocks saving until the rep reports it; monthly audit of 200 notes by pharmacovigilance; scenario in certification | Head of Pharmacovigilance |
+| R1 | A possible adverse event in a note is missed or not forwarded in the required window | Medium | Severe | Real-time screen blocks saving until the rep reports it; monthly audit of 200 notes by the drug safety team; scenario in certification | Head of Drug Safety |
 | R2 | A drafted email contains an off-label or unbalanced claim | Medium | Severe | Drafts assemble only MLR-approved modules with safety language attached; reps can't free-write claims into drafts | Head of MLR Review |
 | R3 | Patient details (names, dates of birth, conditions tied to a person) end up in saved notes | Medium | High | Screen flags personal and health details; privacy review of flagged notes; training scenario | Privacy officer |
 | R4 | Reps see the copilot as surveillance and avoid it | High | High | Publish tracking policy before pilot; managers see counts, not content; sponsor states it on video | Chief Commercial Officer |
@@ -59,7 +59,7 @@ Likelihood and impact are rated Low, Medium or High; Severe is used for impact w
 | R7 | MSL summaries misstate a study result | Medium | High | Summaries cite and link sources; MSLs certify on checking; monthly medical accuracy sample | Chief Medical Officer |
 | R8 | Commercial and medical data mix, breaking the firewall | Low | Severe | Separate configurations and data access; compliance tests before each wave | Chief Compliance Officer |
 | R9 | MLR becomes a bottleneck building modules | High | Medium | Start module build in week 1; contract reviewers for 8 weeks; prioritize the 40 most-used messages | Head of MLR Review |
-| R10 | Pharmacovigilance intake is overwhelmed by new flags | Medium | Medium | Forecast from pilot data; temporary staff during waves; triage rules | Head of Pharmacovigilance |
+| R10 | Drug safety intake is overwhelmed by new flags | Medium | Medium | Forecast from pilot data; temporary staff during waves; triage rules | Head of Drug Safety |
 | R11 | Vendor changes the underlying model without notice | Medium | Medium | Contract requires notice; AI review board re-tests before enabling changes | VP, Sales Operations |
 | R12 | Change fatigue after last year's CRM upgrade | Medium | Medium | Small pilot; visible quick wins; no launches during quarter-end or national meetings | Change lead |
 
