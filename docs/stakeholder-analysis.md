@@ -26,7 +26,7 @@ Two sponsors are used because the tool serves two functions that are deliberatel
 
 | Group | Size | Impact | Influence | Current stance (from interviews) | What they need from the program | Engagement owner |
 | --- | --- | --- | --- | --- | --- | --- |
-| Sales reps | 420 | High | Medium | Curious but wary; worried about being watched | Proof it saves time; a clear tracking policy; a say in the design | District managers and champions |
+| Sales reps | 380 | High | Medium | Curious but wary; worried about being watched | Proof it saves time; a clear tracking policy; a say in the design | District managers and champions |
 | District managers | 38 | High | High | Mixed; worried about coaching time and losing call volume as a measure | New scorecard; coaching guide; early access | Regional directors and change lead |
 | Regional directors | 6 | Low | High | Supportive if numbers hold | Regional adoption data; a role at wave launches | Chief Commercial Officer |
 | MSLs | 64 | High | Medium | Open, but worried about scientific accuracy | Proof summaries cite sources; their own configuration | MSL managers and medical champions |

@@ -6,7 +6,7 @@
 
 ## Readiness: ADKAR pulse survey
 
-A pre-launch survey (fictional, 312 responses from 545 people invited, a 57% response rate) asked two questions per ADKAR element on a 1 to 5 scale. Following Prosci's guidance, the plan focuses on the earliest element that scores below 3 for each group (its barrier point), because later elements can't take hold until earlier ones do.
+A pre-launch survey (fictional, 312 responses from 505 people invited, a 62% response rate) asked two questions per ADKAR element on a 1 to 5 scale. Following Prosci's guidance, the plan focuses on the earliest element that scores below 3 for each group (its barrier point), because later elements can't take hold until earlier ones do.
 
 | Group | n | Awareness | Desire | Knowledge | Ability | Reinforcement | Barrier point |
 | --- | --- | --- | --- | --- | --- | --- | --- |

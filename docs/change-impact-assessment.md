@@ -10,7 +10,7 @@ For each role, the assessment looks at five dimensions of change: process, tools
 
 | Role | People | Process | Tools | Behaviors | Measures | Overall |
 | --- | --- | --- | --- | --- | --- | --- |
-| Sales reps | 420 | High | High | High | Medium | High |
+| Sales reps | 380 | High | High | High | Medium | High |
 | District managers | 38 | Medium | Medium | High | High | High |
 | MSLs | 64 | High | High | Medium | Medium | High |
 | MLR reviewers | 14 | High | Medium | Medium | Medium | High |
@@ -23,7 +23,7 @@ For each role, the assessment looks at five dimensions of change: process, tools
 
 ## Detail for high-impact roles
 
-### Sales reps (420)
+### Sales reps (380)
 
 | | Today | After Field Copilot |
 | --- | --- | --- |

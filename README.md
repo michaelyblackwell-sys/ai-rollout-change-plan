@@ -1,6 +1,6 @@
 # Rolling out an AI copilot to a pharma field team: a change management case study
 
-A change plan for bringing a generative AI assistant to 420 sales reps and 64 medical science liaisons at a mid-size pharmaceutical company, built with ADKAR, Kotter's 8 steps and Prosci's research on what makes change stick.
+A change plan for bringing a generative AI assistant to 380 sales reps and 64 medical science liaisons at a mid-size pharmaceutical company, built with ADKAR, Kotter's 8 steps and Prosci's research on what makes change stick.
 
 **Author:** Michael Blackwell · **Type:** consulting-style case study · **Reading time:** about 10 minutes
 
@@ -8,7 +8,7 @@ A change plan for bringing a generative AI assistant to 420 sales reps and 64 me
 
 ## At a glance
 
-- **The change:** Kestrelmoor is putting "Field Copilot," a generative AI assistant inside its CRM, in front of 484 field employees. It writes pre-call briefings, turns dictated notes into call reports, drafts follow-up emails from approved content and summarizes literature for medical teams.
+- **The change:** Kestrelmoor is putting "Field Copilot," a generative AI assistant inside its CRM, in front of 444 field employees. It writes pre-call briefings, turns dictated notes into call reports, drafts follow-up emails from approved content and summarizes literature for medical teams.
 - **Why it's hard:** The technology is the easy part. The industry has bought AI faster than people use it. In Deloitte's 2026 State of AI survey of 378 life sciences and health care leaders, only 24% of workers with AI access use it more than 60% of the time in their daily workflow, and 89% of life sciences and health care companies have not redesigned jobs around AI. In Deloitte's 2026 life sciences outlook, only 22% of executives said they have scaled AI successfully.
 - **The biggest risks are compliance risks:** a missed adverse event, an off-label claim in a drafted email, or patient details saved in a call note. Each one has a guardrail and an owner in this plan.
 - **The plan:** 12 months in four phases, with a 90-day pilot in 4 districts and a go/no-go gate before every wave.
@@ -33,7 +33,7 @@ A change plan for bringing a generative AI assistant to 420 sales reps and 64 me
 
 ## 1. Situation and goals
 
-**The company (fictional).** Kestrelmoor Pharmaceuticals is a US-only drug company with about 3,600 employees and two marketed brands, one in cardiometabolic disease and one in immunology. Its field force has 420 sales reps in 38 districts, led by 38 district managers and 6 regional directors. Medical affairs has 64 medical science liaisons (MSLs) and 8 MSL managers.
+**The company (fictional).** Kestrelmoor Pharmaceuticals is a US-only drug company with about 3,600 employees and two marketed brands, one in cardiometabolic disease and one in immunology. Its field force has 380 sales reps in 38 districts, led by 38 district managers and 6 regional directors. Medical affairs has 64 medical science liaisons (MSLs) and 8 MSL managers.
 
 **The problem.** Reps spend too little of their week with doctors. Deloitte reports that biopharma reps spend less than one-third of their workday with customers, and nearly 70% of reps it surveyed said admin work like post-meeting reports adds little or no value. Kestrelmoor's own (fictional) time study matches that: reps spend 32% of their time with health care providers and 6.5 hours a week on call notes and follow-up.
 
@@ -59,7 +59,7 @@ A person reviews everything before it is saved or sent. This mirrors how vendors
 | Compliance flags (adverse event, off-label, patient details) that reach a saved record | not measured | 0 in monthly audit |
 | Users certified before they get access | not applicable | 100% |
 
-At 2.5 hours saved a week, 420 reps and 46 working weeks, the field gets back about 48,300 hours a year, roughly 26 full-time equivalents of selling time. That figure is an estimate built on the fictional baseline.
+At 2.5 hours saved a week, 380 reps and 46 working weeks, the field gets back about 43,700 hours a year, roughly 24 full-time equivalents of selling time. That figure is an estimate built on the fictional baseline.
 
 ## 2. Approach
 
@@ -105,7 +105,7 @@ The change is not the same size for everyone. Full assessment: [docs/change-impa
 
 | Role | People | What changes most | Impact |
 | --- | --- | --- | --- |
-| Sales reps | 420 | Dictate and review call notes instead of typing them; use briefings before calls | High |
+| Sales reps | 380 | Dictate and review call notes instead of typing them; use briefings before calls | High |
 | District managers | 38 | Coach from copilot briefings; stop judging reps by call volume | High |
 | MSLs | 64 | Use summaries and insight capture; check every summary against the source | High |
 | MLR reviewers | 14 | Approve reusable content modules up front instead of one email at a time | High |

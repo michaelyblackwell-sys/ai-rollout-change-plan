@@ -40,7 +40,7 @@ gantt
 
 ## Phase 1: Pilot (months 3 to 5)
 
-- **Who:** 4 districts (44 reps, chosen to cover both brands and both urban and rural territories) and 10 MSLs
+- **Who:** 4 districts (40 reps, chosen to cover both brands and both urban and rural territories) and 10 MSLs
 - **How:** managers and champions trained 2 weeks ahead; reps and MSLs trained and certified the week before go-live; champion huddles weekly
 - **What we learn:** time saved, flag volumes for the drug safety team, the most common errors, what reps hate, what needs fixing before scale
 - **Short-term win to publicize:** first time-study result at week 6
@@ -66,11 +66,11 @@ Three waves of about 6 weeks each, grouped by region so district managers can su
 
 | Wave | Who | Approx. people |
 | --- | --- | --- |
-| 1 | Northeast and Mid-Atlantic districts | 140 reps, 13 district managers |
-| 2 | Southeast and Central districts | 130 reps, 12 district managers |
-| 3 | West districts and the remaining MSLs | 106 reps, 9 district managers, 54 MSLs |
+| 1 | Northeast and Mid-Atlantic districts | 130 reps, 13 district managers |
+| 2 | Southeast and Central districts | 120 reps, 12 district managers |
+| 3 | West districts and the remaining MSLs | 90 reps, 9 district managers, 54 MSLs |
 
-The pilot's 4 districts (44 reps, 4 district managers) and 10 MSLs make up the rest of the 420 reps, 38 district managers and 64 MSLs.
+The pilot's 4 districts (40 reps, 4 district managers) and 10 MSLs make up the rest of the 380 reps, 38 district managers and 64 MSLs.
 
 A lighter gate before waves 2 and 3 checks the guardrail KPIs and that the previous wave reached 60% weekly active users by week 4.
 
